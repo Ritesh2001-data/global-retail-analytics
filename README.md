@@ -29,7 +29,9 @@ An end-to-end analytics project on a multi-country electronics retailer: raw tab
 11. [Repository Structure](#repository-structure)
 12. [Skills Demonstrated](#skills-demonstrated)
 13. [Assumptions & Notes](#assumptions--notes)
-14. [Author](#author)
+14. [AI Usage](#ai-usage)
+15. [Author](#author)
+
 
 ## Project Overview
 
@@ -268,6 +270,13 @@ Pareto Top 80% count   = CALCULATE(COUNT(dim_products[cum_revenue_pct]), dim_pro
 - Full-year analysis covers 2016–2020; Jan–Feb 2021 is partial and excluded from BR-01 to BR-03 and BR-05. BR-04 and BR-06 use all orders through 2021-02-20.
 - The Pareto cutoff is 709 products in SQL (it includes the product that crosses the 80% line). The dashboard card counts products with cumulative revenue ≤ 80% and shows 708.
 - The Online store (`store_key = 0`) is separated from physical stores (`store_key ≥ 1`) in channel analysis.
+
+## AI Usage
+
+Because this is a self-directed personal project without a live stakeholder, AI tools were used strictly in a supporting role:
+
+- **Business requirements:** Used to brainstorm and frame the six business questions (`BR-01` to `BR-06`) to simulate real-world stakeholder requests.
+- **SQL review:** Used to double-check SQL queries for edge cases, logic, and syntax accuracy after drafting them.
 
 ## Author
 
